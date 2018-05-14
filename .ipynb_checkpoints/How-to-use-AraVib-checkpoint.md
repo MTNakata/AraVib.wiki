@@ -1,15 +1,15 @@
-#0. Topics
+# 0. Topics
 
 1. Preparation
 1. Run AraVib
 1. Output
 1. Test samples
 
-#1. Preparation
+# 1. Preparation
 
 A set of movies (.mov or .MOV files) captured by slow-motion mode of iPhone/iPad camera are put in `AraVib/mov/movie_tmp`.
 
-<img src="https://github.com/MTNakata/Image_folder/blob/master/AraVib_prep_001.png" width="200">
+<img src="https://github.com/MTNakata/Image_folder/blob/master/AraVib_prep_001.png" width="450">
 
 If you import a set of movie files from your iPhone or iPad via wired connection using Photos App on Mac, the files will be found in the following folder.
 
@@ -18,7 +18,7 @@ If you import a set of movie files from your iPhone or iPad via wired connection
 All files in `AraVib / mov / movie_tmp` are automatically analyzed.  
 Remove files which you don't want to analyze from the folder.
 
-#2. Run AraVib
+# 2. Run AraVib
 
 Run AraVib on the Terminal when you are ready!
 
@@ -43,7 +43,7 @@ Record images in process? (y/n):
 In the case of `y`, the binary images and the red marker-tracing images are output.  
 If `n`, the record process is omitted and the run time will be shortened.
 
-#3. Output
+# 3. Output
 
 Three types of graphs are output to `AraVib/mov/summary` for each sample analysis.
 
@@ -53,7 +53,7 @@ Three types of graphs are output to `AraVib/mov/summary` for each sample analysi
 
 The list of the damped natural frequencies are output as .csv files to `AraVib/mov/summary` when all the samples have been analyzed.
 
-#4. Test samples
+# 4. Test samples
 
 You can find several test samples in `AraVib/mov/_sample_files/movie_tmp`.  
 Move these files to `AraVib/mov/movie_tmp` and experience AraVib!

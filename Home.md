@@ -1,6 +1,6 @@
 Welcome to the AraVib wiki!
 
-#Developmental environment
+# Developmental environment
 
 Our developmental environment is shown in the following:
 

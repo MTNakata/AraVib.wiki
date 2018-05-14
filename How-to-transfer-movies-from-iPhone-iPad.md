@@ -1,36 +1,34 @@
-##How to transfer the slow-motion video from iPhone/iPad to PC
+# How to transfer the slow-motion video from iPhone/iPad to PC
 
 Slow-motion mode can be used with iPhone6 or later, iPad Pro 2017 or later.
 
-**!Caution!  
-There are many situations when Slow-motion-movie files (240 fps) are automatically converted to temporally distorted-video files (30 fps). Such video files cannot be analyzed correctly no longer. The files should keep in the Photos App and take a backup in iCloud or iTunes. It is difficult to restore the data if they have been converted and deleted.**
-
-The following shows how to transfer the files successfully, failed cases and how to check the authenticity.
-
-**iPhone/iPad settings**
+## iPhone/iPad settings
 
 1. Settings → Camera → Format → Select "Most Compatible"
 1. Settings → Photos → Select "Keep Originals" in Transfer to Mac or PC
 
-**Most reliable method**
+## Transfer method
 
-The most reliable method is the USB transfer method. Connect your iPhone/iPad and Mac with USB and transfer the movie files with the Photo app in Mac. The transferred pictures or movies will be stored at the following path. Confirm that from Terminal.
+The most reliable method for file transfer is the USB-transfer method. Connect your iPhone/iPad and Mac with USB and transfer the movie files with the Photo app in Mac. The transferred pictures or movies will be stored at the following path. Confirm that from Terminal.
 
 `Pictures/Photos Library.photoslibrary/Masters/[YYYY]/[MM]/[DD]/`
 
 Reference: http://www.idownloadblog.com/2017/11/22/how-to-shoot-slo-mo-video-1080p-at-240fps-iphone/
 
-**Successful (in the case of iPhone6 only)**
+## Another method (only iPhone6)
 
 Each file was transfered from the "Photo" folder using Airdrop by the "Share" function or the Wifi by the "Upload" function of the iPhone App "Documents by Readdle".
 
 Readdle's Documents: https://readdle.com/documents
 
-**Failed**
+## Failed method
 
 File were transfered from the iPhone/iPad's Photo App using Airdrop.
 
-**Checking the authenticity**
+**!Caution!  
+In this case, slow-motion-movie files (240 fps) are automatically converted to temporally distorted-video files (30 fps) whicn cannot be analyzed correctly.**
+
+## Checking the authenticity
 
 Please check with the information of the movie file in the message when executing the `ffmpeg` command.
 
@@ -87,3 +85,4 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/AraVib/mov/movie_tmp/2018-04-26 14.50.
     Side data:
       displaymatrix: rotation of -90.00 degrees
 ```
+
