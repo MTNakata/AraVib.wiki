@@ -15,7 +15,7 @@ If you import a set of movie files from your iPhone or iPad via wired connection
 
 `Pictures/Photos Library.photoslibrary/Masters/[YYYY]/[MM]/[DD]/`
 
-All files in `AraVib / mov / movie_tmp` are automatically analyzed.  
+All files in `AraVib/mov/movie_tmp` are automatically analyzed.  
 Remove files which you don't want to analyze from the folder.
 
 # 2. Run AraVib
